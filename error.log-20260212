@@ -1,0 +1,1 @@
+2026/02/11 23:01:50 [warn] 6#6: *595048 an upstream response is buffered to a temporary file /var/cache/nginx/fastcgi_temp/1/11/0000000111 while reading upstream, client: 138.124.49.64, server: _, request: "GET /admin/ HTTP/1.1", upstream: "fastcgi://127.0.0.1:8102", host: "185.28.84.62"
